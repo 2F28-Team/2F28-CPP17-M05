@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+project(studio_cpp17_module05 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_executable(m05_01_class 05_oop/01_class.cpp)
+add_executable(m05_02_access 05_oop/02_access.cpp)
+add_executable(m05_03_lifetime 05_oop/03_lifetime.cpp)
+add_executable(m05_04_this_static 05_oop/04_this_static.cpp)
+add_executable(m05_05_copy_reference 05_oop/05_copy_reference.cpp)
+add_executable(m05_06_composition 05_oop/06_composition.cpp)
+add_executable(m05_07_inheritance 05_oop/07_inheritance.cpp)
+add_executable(m05_08_virtual 05_oop/08_virtual.cpp)
+add_executable(m05_09_abstract 05_oop/09_abstract.cpp)
+add_executable(m05_10_slicing 05_oop/10_slicing.cpp)
+add_executable(m05_11_virtual_destructor 05_oop/11_virtual_destructor.cpp)
